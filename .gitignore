@@ -1,7 +1,9 @@
 **/*
 
-!resume.tex
-!resume.pdf
-!resume.png
-!README.md
-!convert.sh
+!security-eng/
+
+!**/*resume.tex
+!**/*resume.pdf
+!**/*resume.png
+!**/*README.md
+!**/*convert.sh
