@@ -113,8 +113,8 @@
 
 \begin{center}
     \textbf{\Huge \scshape Raymond Yang} \\ \vspace{3pt}
-    \href{mailto:yang.ry05@gmail.com}{\underline{yang.ry05@gmail.com}} $|$
-    \href{https://linkedin.com/in/yangr0}{\underline{linkedin.com/in/yangr0}} $|$
+    \href{yang.ry05@gmail.com}{\underline{yang.ry05@gmail.com}} $|$
+    \href{linkedin.com/in/yangr0}{\underline{linkedin.com/in/yangr0}} $|$
     \href{https://github.com/yangr0}{\underline{github.com/yangr0}} $|$
     \href{https://y4ng.dev}{\underline{y4ng.dev}}
 \end{center}
@@ -123,73 +123,72 @@
 \section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {University of Illinois Urbana-Champaign}{August 2024 -- May 2028 (Expected)}
+      {University Of Illinois Urbana-Champaign}{August 2024 -- Expected: May 2028}
       {Bachelor of Science in Computer Science + Linguistics}{Urbana, IL}
       \resumeItemListStart
         \resumeItem{GPA: 3.63}
-        \resumeItem{Relevant Coursework: Discrete Structures, Data Structures, Computer Architecture, Systems Programming}
-        \resumeItem{Organizations: ACM SIGPwny (security), ACM GNU/Linux Users' Group}
+        \resumeItem{Relevant Coursework: Discrete Structures, Data Structures, Computer Architecture, System Programming}
+        \resumeItem{Organizations: ACM SIGPwny, ACM GNU/Linux Users' Group, Skateboarding Illini, GTO Illini}
       \resumeItemListEnd
+
   \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Rust, Python, HCL, Bash, Regex, HTML, CSS, SQL, Typescript, Verilog, C++, C} \\
+     \textbf{Libraries/Frameworks}{: Actix Web, Flask, Cargo Lambda, Next.js, React, OCSF, Wrangler, Expo, React Native} \\
+     \textbf{Technologies}{: Terraform, Kubernetes, AWS, Cloudflare, Puppet, Docker, Elasticsearch, Git, Github Actions, FluxCD} \\
+     \textbf{Skills}{: CI/CD, Linux System Administration, Systems Design, Detection Engineering, ETL, Data Engineering, Application Security, Endpoint Security, Network Security, SOPS} \\
+     \textbf{Spoken Languages}{: English, Chinese (Mandarin, Fuzhounese)} \\
+    }}
+\end{itemize}
 
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
-
     \resumeSubheading
       {DevOps Engineer}{March 2022 -- Present}
-      {Mezzanotte Labs}{Remote}
+      {Mezzanotte Labs}{Remote (Seasonal)}
       \resumeItemListStart
-        \resumeItem{Own all company IaC and built the GitOps platform (Terragrunt, FluxCD) that spins up isolated Kubernetes clusters on demand for the query engine, cutting setup from hours to one PR and about 15 minutes}
-        \resumeItem{Run self-managed Kubernetes on Hetzner instead of a managed service to cut per-cluster cost, with SOPS-encrypted secrets and bootstrap credentials rotated every 3 hours}
-        \resumeItem{Prototyped a query engine from scratch, then moved the product onto Apache DataFusion Ballista (Rust) once it covered our needs}
-        \resumeItem{Ported a high-volume Rust log ingestion service from an HTTP server to AWS Lambda (Cargo Lambda, ALB, S3, Route 53) in Terraform, projecting about 60\% lower run cost}
+        \resumeItem{Architected a high-performance, high-availability, self-managed Kubernetes platform utilizing Terragrunt for IaC, FluxCD for GitOps-driven multi-cluster scalability, and SOPS for secure secret management}
+        \resumeItem{Oversaw all company infrastructure and implemented IaC resulting in reduced provisioning and deployment time}
+        \resumeItem{Collaborated directly with the lead engineer to architect and strategize products, resulting in performance improvements and an increased system scalability}
       \resumeItemListEnd
 
     \resumeSubheading
       {Security Engineer}{March 2025 -- August 2025}
       {CVS Health (via Colossus Technologies Group)}{Remote (Contract)}
       \resumeItemListStart
-        \resumeItem{Built a Rust prototype of a security data pipeline covering ingestion endpoint simulation (Splunk, CrowdStrike), OCSF normalization, and inline detection, designed for 100TB+ of data per day at near real-time latency}
-        \resumeItem{Flagged unsustainable cost in the proposed AWS Managed Flink architecture and built a Terraform alternative on EKS with Karpenter autoscaling, projecting a 50\% cut in compute cost}
-        \resumeItem{Argued against forking Datadog Vector for ingestion and vendored only the handful of sources and sinks we needed, shrinking attack surface without missing the deadline}
+        \resumeItem{Developed a Rust prototype performing ingestion endpoint simulation (Splunk, Crowdstrike), OCSF normalization, and inline detection, designed to handle over 100TB of data per day with near real-time processing}
+        \resumeItem{Identified unsustainable costs in the proposed AWS Flink architecture and independently built a production-grade Terraform alternative with EKS/Karpenter, projecting a 50\% reduction in compute costs}
+        \resumeItem{Collaborated with senior to principal level engineers to define core requirements and validate the architecture on various system designs, ensuring they addressed key operational pain points}
       \resumeItemListEnd
 
     \resumeSubheading
       {Software Engineer Intern}{September 2020 -- November 2021}
       {Blackbot Security}{Remote}
       \resumeItemListStart
-        \resumeItem{Integrated Mythic C2 and Atomic Red Team into the company's in-house offensive C2 framework (built on SILENTTRINITY) and worked on its terminal frontend in Python prompt\_toolkit}
+        \resumeItem{Implemented multiple features for an in-house C2 framework in Python}
         \resumeItem{Authored four detection test cases for Red Canary's Atomic Red Team (12k+ stars), mapped to MITRE ATT\&CK techniques T1560.002, T1486, T1059.006, T1053.006}
-      \resumeItemListEnd
-
+    \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{OpenStations} $|$ \emph{TypeScript, Expo, Cloudflare Workers, R2, Supabase}}{\small In staging}
+          {\textbf{High-Volume Log Ingestion Service} $|$ \emph{Terraform, Rust, AWS}}{}
           \resumeItemListStart
-            \resumeItem{Building an iOS and Android app with image posts, comments, and chat, where Workers handle auth, EXIF stripping, size caps, and hash-blocklist checks on every upload}
-            \resumeItem{Wrote a Worker that rewrites uploaded MP4s to faststart by reading the moov atom from the file's tail and patching stco offsets, streaming through R2 without holding the video in memory}
+            \resumeItem{Spearheaded a Terraform project to transform a high-volume in-house log ingestion service from a Rust HTTP server to an AWS stack (Route 53, ALB, ACM, S3, AWS Lambda) using Cargo Lambda, projecting to reduce costs by 60\%}
           \resumeItemListEnd
       \resumeProjectHeading
-          {\textbf{RBust} $|$ \emph{Rust}}{\small 55 GitHub stars}
+          {\textbf{Vulnerability Management Workflow} $|$ \emph{Terraform, Python}}{}
           \resumeItemListStart
-            \resumeItem{Wrote an async web fuzzer in Rust for discovering hidden paths and endpoints on web servers}
+            \resumeItem{Managed workflow by utilizing Github Actions for CI/CD, Terraform for IaC, OpenVAS for vulnerability scanning, and n8n to automate ticket creation}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
-%-----------PROGRAMMING SKILLS-----------
-\section{Technical Skills}
- \begin{itemize}[leftmargin=0in, label={}]
-    \small{\item{
-     \textbf{Languages}{: Rust, Python, HCL, Bash, TypeScript, SQL, C, C++} \\
-     \textbf{Infrastructure}{: Kubernetes, Terraform/Terragrunt, FluxCD, AWS, Hetzner, Cloudflare, Docker, GitHub Actions, Linux} \\
-     \textbf{Security}{: Detection Engineering, OCSF, MITRE ATT\&CK, Splunk, CrowdStrike, Elasticsearch, OpenVAS, SOPS} \\
-     \textbf{Frameworks}{: Actix Web, Cargo Lambda, DataFusion Ballista, Flask, React, React Native (Expo), Supabase}
-    }}
- \end{itemize}
 
 \end{document}
