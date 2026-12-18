@@ -120,7 +120,7 @@
       {DevOps Engineer}{March 2022 -- Present}
       {Mezzanotte Labs}{Remote (Part-time)}
       \resumeItemListStart
-        \resumeItem{Own all company infrastructure, including the GitOps platform (Terragrunt, FluxCD) that spins up isolated Kubernetes clusters for our query engine (DataFusion Ballista) in one PR and 15 minutes, down from hours}
+        \resumeItem{Own all company infrastructure, including a GitOps platform (Terragrunt, FluxCD) that provisions isolated Kubernetes clusters from price-tier presets with per-cluster overrides, in one PR and 15 minutes instead of hours}
         \resumeItem{Cut projected per-cluster cost about 65\% versus EKS by running self-managed Kubernetes on Hetzner, secured with SOPS-encrypted secrets and bootstrap credentials rotated every 3 hours}
         \resumeItem{Ported a high-volume Rust log ingestion service from an HTTP server to AWS Lambda (Cargo Lambda, ALB, S3), all in Terraform, projecting about 60\% lower run cost}
       \resumeItemListEnd
@@ -131,7 +131,7 @@
       \resumeItemListStart
         \resumeItem{Built a Rust prototype of a security data pipeline covering ingestion endpoint simulation (Splunk, CrowdStrike), OCSF normalization, and inline detection, designed for 100TB+ of data per day at near real-time latency}
         \resumeItem{Caught unsustainable cost in the proposed AWS Managed Flink architecture and built a Terraform alternative on EKS with Karpenter autoscaling, projecting a 50\% cut in compute cost}
-        \resumeItem{Vendored only the 3 sources and 3 sinks the pipeline used from Datadog Vector instead of forking all $\sim$100 of its components, keeping the ingestion attack surface and dependency tree small}
+        \resumeItem{Vendored only the 3 sources and 2 sinks the pipeline used from Datadog Vector instead of forking all $\sim$100 of its components, keeping the ingestion attack surface and dependency tree small}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -166,8 +166,8 @@
  \begin{itemize}[leftmargin=0in, label={}]
     \small{\item{
      \textbf{Languages}{: Rust, Python, HCL, TypeScript, Bash, SQL, C} \\
-     \textbf{Infrastructure}{: Kubernetes, Terraform/Terragrunt, FluxCD, AWS, Cloudflare, Hetzner, Docker, GitHub Actions, Linux} \\
-     \textbf{Security}{: Detection Engineering, OCSF, MITRE ATT\&CK, Splunk, CrowdStrike, Offensive Tooling (C2), SOPS} \\
+     \textbf{Infrastructure}{: Kubernetes, Terraform, Terragrunt, FluxCD, AWS, Cloudflare, Hetzner, Docker, GitHub Actions, Linux} \\
+     \textbf{Security}{: Detection Engineering, OCSF, MITRE ATT\&CK, Splunk, CrowdStrike, Offensive Tooling, SOPS} \\
      \textbf{Frameworks/Tools}{: Actix Web, Cargo Lambda, DataFusion Ballista, React Native (Expo), Supabase, Flask} \\
      \textbf{Spoken Languages}{: English, Chinese (Mandarin, Fuzhounese)}
     }}
